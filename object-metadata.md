@@ -1,6 +1,6 @@
 # object metadata
 
-[[Objects]] can be [tagged](#tags). Objects can have [relations](#relations) to other objects. 
+[Objects](objects) can be [tagged](#tags). Objects can have [relations](#relations) to other objects. 
 
 ## Tags
 
