@@ -1,10 +1,10 @@
-`giza` 🔻 is a set of instructions to build an AI language for a problem space. Humans use `giza` to ingest and process data, train and evaluate models, and produce artifacts for use in an AI production system.
+`giza` 🔻 is a mathematical model that yields a language for humans and machines to use to interact in the context of a problem space. Such interactions include ingesting and processing data, training and evaluating models, producing artifacts in an AI production system, and interfacing with digital systems through API calls. [awesome-bash-cli 🚀 ](https://github.com/kamangir/awesome-bash-cli) is a hybrid [Python](https://www.python.org/) + [Bash](https://www.gnu.org/software/bash/) library for implementing a `giza` language.
 
-`giza` builds a mathematical model for the problem space by identifying the atomic components and the operational that are relevant to them and yields a [Python](https://www.python.org/) + [Bash](https://www.gnu.org/software/bash/) design.
+[[plugins]] enable multiple trees in the language space. For example, [`vanwatch`: Vancouver-Watching 🌈](https://github.com/kamangir/Vancouver-Watching) runs object detection on the latest images from traffic cameras in downtown Vancouver. In this example, runs an [[ingest]] followed by a [[publish]]. 
 
-🔥 
-
-Answer the following questions to start using `giza`.
-
-1. What are the [[objects]] of interest?
-1. What are the [[plugins]]?
+```bash
+abcli select
+# vanwatch discover vancouver
+vanwatch ingest vancouver
+abcli publish . random_url
+```
