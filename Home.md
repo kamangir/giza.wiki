@@ -1,4 +1,4 @@
-`giza` 🔻 is a mathematical model for building a language for humans and machines to use to interact in the context of a problem space. Such interactions include ingesting and processing data, training and evaluating models, producing artifacts in an AI production system, and interfacing with digital systems through API calls. [awesome-bash-cli 🚀 ](https://github.com/kamangir/awesome-bash-cli) is a hybrid [Python](https://www.python.org/) + [Bash](https://www.gnu.org/software/bash/) library for implementing a `giza` language.
+`giza` 🔻 is a mathematical model for building a language for humans and machines to interact in the context of a problem space. Such interactions include ingesting and processing data, training and evaluating models, producing artifacts in an AI production system, and interfacing with digital systems through API calls. [awesome-bash-cli 🚀 ](https://github.com/kamangir/awesome-bash-cli) is a hybrid [Python](https://www.python.org/) + [Bash](https://www.gnu.org/software/bash/) library for implementing a `giza` language.
 
 ---
 
