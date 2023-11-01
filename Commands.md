@@ -1,8 +1,16 @@
-A valid [bash command](https://www.gnu.org/software/bash/) is a string of characters "<command>" that, when entered in the bash prompt, does not produce the following error message,
+A command is a sequence of characters connected by special characters, such as spaces, pipes (`|`), semicolons, and dots. A command can be pasted into a [[terminal]]. In general, the command `<command>` produces the following reply,
 
 ```bash
 bash: <command>: command not found.
 ```
+
+If not, the command is valid. 🔥 
+
+A valid [bash command](https://www.gnu.org/software/bash/) is the string of characters `<command>` that, when entered in the bash prompt, does not produce the following error message,
+
+
+
+
 
 Any valid bash command is a `giza` command. Conversely, Any `giza` command is a valid bash command in a [terrformed](terraform) environment.
 
