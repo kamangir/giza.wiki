@@ -1,1 +1,7 @@
-`giza` is a mathematical model for building AI languages with python + bash. `giza` languages yield [[commands]] that can be run in a [terraformed](terraform) environment, individually or collectively as [[scripts]], through the [[terminal]] or a job processing system such as [AWS Batch](https://aws.amazon.com/batch/). Commands consume and modify [[objects]].
+- [[commands]]
+- [[objects]]
+- [[scripts]]
+- [[terminal]]
+- [[terraform]]
+
+
