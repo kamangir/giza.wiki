@@ -1,3 +1,4 @@
+- [[arguments]]
 - [[callable]]
 - [[commands]]
 - [[core]]
