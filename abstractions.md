@@ -1,6 +1,7 @@
 - [[commands]]
 - [[core]]
 - [[objects]]
+- [[plugins]]
 - [[scripts]]
 - [[terminal]]
 - [[terraform]]
