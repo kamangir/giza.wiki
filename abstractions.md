@@ -1,4 +1,5 @@
 - [[commands]]
+- [[core]]
 - [[objects]]
 - [[scripts]]
 - [[terminal]]
