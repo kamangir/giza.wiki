@@ -6,23 +6,11 @@ bash: `<command>`: command not found.
 
 Any valid bash command is a `giza` command. Conversely, Any `giza` command is a valid bash command in a [terrformed](terraform) environment.
 
-A `giza` implementation is built on a [[core]] that can be called by its name.
-
-```bash
-<core> <command>
-```
-
-For example, `abcli` is the core of [`awesome-bash-cli` 🚀 ](https://github.com/kamangir/awesome-bash-cli). `giza` [[plugins]] are also generally callable,
-
-```bash
-<plugin-name> <command>
-```
-
-For example, see [`vanwatch`](https://github.com/kamangir/Vancouver-Watching).
-
 ---
 
-A `giza` command is made from arguments.
+A `giza` command starts with a [[callable]] and contains 🔥 
+
+- the command
 
 - A `<keyword>`.
 - Reference to an [object](objects): `<object-name>`, `.`, `..`, `...`, `....`.
