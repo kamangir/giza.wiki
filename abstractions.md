@@ -1,5 +1,3 @@
-- [[arguments]]
-- [[callable]]
 - [[commands]]
 - [[core]]
 - [[objects]]
