@@ -1,1 +1,0 @@
-The [[core]] is the [[callable]] in a `giza` implementation that is initialized first. The `core` loads the [[plugins]] and [[terraform]]s the environment. For example, `abcli` is the core of [`awesome-bash-cli` 🚀 ](https://github.com/kamangir/awesome-bash-cli).
